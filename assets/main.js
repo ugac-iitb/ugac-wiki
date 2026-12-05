@@ -7,6 +7,7 @@ var pages = [
   'dues',
   'fast-track-degree',
   'rejoining-procedure',
+  'nptel-guide',
 
   'idddp',
   'idddp-eligibility',
@@ -66,6 +67,7 @@ var pages = [
     'dues': 'dues.html',
     'fast-track-degree': 'fast-track-degree.html',
     'rejoining-procedure': 'rejoining-procedure.html',
+    'nptel-guide': 'nptel-guide.html',
     'idddp': 'idddp.html',
     'idddp-eligibility': 'idddp-eligibility.html',
     'idddp-application': 'idddp-application.html',
@@ -817,6 +819,7 @@ var pages = [
     else if(path.indexOf('dues.html') >= 0) page = 'resources';
     else if(path.indexOf('fast-track-degree.html') >= 0) page = 'resources';
     else if(path.indexOf('rejoining-procedure.html') >= 0) page = 'resources';
+    else if(path.indexOf('nptel-guide.html') >= 0) page = 'resources';
     else if(path.indexOf('idddp') >= 0) page = 'idddp';
     else if(path.indexOf('grad') >= 0) page = 'grad';
     else if(path.indexOf('contact.html') >= 0) page = 'contact';
