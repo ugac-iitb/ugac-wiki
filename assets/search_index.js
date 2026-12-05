@@ -417,7 +417,7 @@ var SEARCH_INDEX = [
     "page": "policy-newsletter",
     "title": "Policy Newsletter",
     "crumb": "Resources",
-    "text": "policy newsletter decoding the latest IITB policies Senate decisions Category V credit limit 36 credits, final semester registration cap 54 credits, dual minor policy more than one minor two minors honours, IDDDP in Chemistry, withdrawal of courses with W grade discontinued course dropping period extended, fixed timeline conversion B.Tech to Dual Degree, re-tagging of courses only once"
+    "text": "policy newsletter decoding the latest IITB policies Senate decisions Category V credit limit 36 credits, final semester registration cap 54 credits, dual minor policy more than one minor two minors honours, IDDDP in Chemistry, fixed timeline conversion B.Tech to Dual Degree, re-tagging of courses only once, Category VI ASP extended credit limit 36 credits VI-A VI-B group, reinstatement of course withdrawal W grade two full-semester electives 18 credits Spring Semester 2026-27 revised course dropping timeline, additional course re-tagging window before final semester 11 December 2026"
   },
   {
     "id": null,
